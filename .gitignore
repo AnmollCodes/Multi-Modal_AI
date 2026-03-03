@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+web/node_modules/
+
+# Build folders
+build/
+dist/
+.webpack/
+.next/
+
+# Environment files
+.env
+
+# OneDrive temporary files
+*.tmp
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
